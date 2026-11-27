@@ -1,0 +1,150 @@
+/* ==========================================================================
+   Tableau AI Insight Extension - Pure Text Seamless Stylesheet
+   ========================================================================== */
+
+:root {
+  --user-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --user-font-size: 13.5px;
+  --line-height-ratio: 1.6;
+  
+  --text-primary: #000000;
+  --text-muted: #666666;
+  --primary-accent: #2563eb;
+  --card-border: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: transparent !important;
+  font-family: var(--user-font-family);
+  color: #000000 !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Pure Text Container */
+.pure-text-container {
+  width: 100%;
+  height: 100%;
+  padding: 4px 6px;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Bold Title Header */
+.insight-title-header {
+  font-family: var(--user-font-family);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  letter-spacing: -0.2px;
+}
+
+/* Insight View Text Formatting */
+.insight-view-text {
+  font-family: var(--user-font-family);
+  font-size: var(--user-font-size);
+  line-height: var(--line-height-ratio);
+  color: var(--text-primary);
+  word-wrap: break-word;
+}
+
+.insight-view-text p {
+  margin-bottom: 8px;
+}
+
+.insight-view-text p:last-child {
+  margin-bottom: 0;
+}
+
+.insight-view-text strong {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.insight-view-text ul, .insight-view-text ol {
+  margin: 6px 0 8px 18px;
+}
+
+.insight-view-text li {
+  margin-bottom: 4px;
+}
+
+.placeholder-text {
+  color: var(--text-muted);
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* Minimalist Shimmer Loading */
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.shimmer-line {
+  height: 12px;
+  background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 3px;
+}
+
+.line-title { width: 40%; }
+.line-full { width: 95%; }
+.line-three-quarters { width: 70%; }
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.loading-subtle-hint {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.spinner-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--primary-accent);
+  animation: pulse-dot 1s infinite alternate;
+}
+
+@keyframes pulse-dot {
+  0% { opacity: 0.3; transform: scale(0.8); }
+  100% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Inline Error Display */
+.error-view-inline {
+  padding: 6px 0;
+}
+
+.error-inline-msg {
+  font-size: 12px;
+  color: #dc2626;
+  font-style: italic;
+}
+
+/* Utility Helpers */
+.hidden {
+  display: none !important;
+}

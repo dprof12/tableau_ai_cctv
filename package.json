@@ -1,0 +1,31 @@
+{
+  "name": "tableau-ai-cctv",
+  "version": "1.0.0",
+  "description": "Token-optimized Tableau Dashboard Extension for CCTV Jakarta AI Insights",
+  "main": "api/generate-insight.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "test-insight": "node test/test-payload.js"
+  },
+  "keywords": [
+    "tableau",
+    "tableau-extension",
+    "cctv",
+    "ai",
+    "insights",
+    "gemini",
+    "openai",
+    "openrouter",
+    "vercel"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "openai": "^4.86.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
