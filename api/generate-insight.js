@@ -153,7 +153,7 @@ export default async function handler(req, res) {
         apiKey,
         baseURL: 'https://openrouter.ai/api/v1',
         defaultHeaders: {
-          'HTTP-Referer': 'https://tableau-ai-cctv.vercel.app',
+          'HTTP-Referer': 'https://tableauaicctv.vercel.app',
           'X-Title': 'Tableau AI Insight CCTV'
         }
       });

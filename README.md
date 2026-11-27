@@ -30,4 +30,4 @@ npm run test-insight
    - `AI_PROVIDER` (`openrouter` / `gemini` / `openai`)
    - `AI_API_KEY` (atau `OPENROUTER_API_KEY` / `GEMINI_API_KEY` / `OPENAI_API_KEY`)
    - `AI_MODEL` (mis. `google/gemini-2.5-flash`)
-3. Pastikan URL di `tableau-ai-cctv.trex` sesuai domain Vercel Anda (`https://tableau-ai-cctv.vercel.app/ui.html`).
+3. Pastikan URL di `tableau-ai-cctv.trex` sesuai domain Vercel Anda (`https://tableauaicctv.vercel.app/ui.html`).
